@@ -1,0 +1,56 @@
+[
+  {
+    "id": "BILL-001",
+    "category": "billing",
+    "question": "How can I download my invoice?",
+    "answer": "Go to Settings > Billing > Invoices. Select the required invoice and click Download PDF."
+  },
+  {
+    "id": "BILL-002",
+    "category": "billing",
+    "question": "Why was I charged twice?",
+    "answer": "Duplicate charges can happen when a payment is retried. Check your billing history. If two completed charges appear, contact billing support with your transaction IDs."
+  },
+  {
+    "id": "BILL-003",
+    "category": "billing",
+    "question": "How do I cancel my subscription?",
+    "answer": "Go to Settings > Billing > Subscription and select Cancel Subscription. Your access remains active until the end of the current billing period."
+  },
+  {
+    "id": "TECH-001",
+    "category": "technical",
+    "question": "The application is not loading.",
+    "answer": "Refresh the page and clear your browser cache. If the issue continues, try another supported browser and check the service status page."
+  },
+  {
+    "id": "TECH-002",
+    "category": "technical",
+    "question": "How do I reset my API key?",
+    "answer": "Go to Settings > Developer > API Keys. Revoke the existing API key and select Create New API Key."
+  },
+  {
+    "id": "TECH-003",
+    "category": "technical",
+    "question": "I am getting an error.",
+    "answer": "Please retry the operation. If the error continues, record the error message and contact technical support."
+  },
+  {
+    "id": "ACC-001",
+    "category": "account",
+    "question": "How do I change my password?",
+    "answer": "Go to Settings > Security > Change Password. Enter your current password and create a new password."
+  },
+  {
+    "id": "ACC-002",
+    "category": "account",
+    "question": "I cannot log into my account.",
+    "answer": "Use the Forgot Password option on the login page. If you still cannot access your account, contact account support for identity verification."
+  },
+  {
+    "id": "ACC-003",
+    "category": "account",
+    "question": "How do I change my email address?",
+    "answer": "Go to Settings > Account and update your email address. You may need to verify the new email address."
+  }
+]
